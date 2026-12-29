@@ -2112,7 +2112,7 @@ doctor-a--doctor,doctor/a,doctor,word,,,Healthcare Professionals,words_es_en
 medico-general--general-practitioner,médico general,general practitioner,phrase,,,Healthcare Professionals,words_es_en
 medico-especialista--medical-specialist,médico especialista,medical specialist,phrase,,,Healthcare Professionals,words_es_en
 nutricionista--nutritionist,nutricionista,nutritionist,word,,,Healthcare Professionals,words_es_en
-paramedico--paramedic,paramédico,paramedic,word,,,Healthcare Professionals,words_es_en
+paramedico--paramedic,paramédico,paramedic,word,noun,,Healthcare Professionals,words_es_en
 quiropractico-a--chiropractor,quiropráctico/a,chiropractor,word,,,Healthcare Professionals,words_es_en
 pediatra--pediatrician,pediatra,pediatrician,word,,,Healthcare Professionals,words_es_en
 primeros-auxilios--first-aid,primeros auxilios,first aid,phrase,,,Healthcare Professionals,words_es_en

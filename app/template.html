@@ -167,7 +167,7 @@ const fold = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase
 const spellings = s => s.includes("/a") ? [s, s.replace(/\/as?\b/g, ""), s.replace(/[oe]?\/a/g, "a")] : [s];
 
 for (const c of DATA.concepts)
-  c.keys = [...new Set([c.en, ...Object.values(c.forms).flat().map(f => f.t)].flatMap(spellings).map(fold))];
+  c.keys = [...new Set([c.en, ...Object.values(c.forms).flat().flatMap(f => f.f ? [f.t, f.f] : [f.t])].flatMap(spellings).map(fold))];
 const bySpanish = new Map();
 for (const c of DATA.concepts) for (const f of c.forms.es)
   bySpanish.set(f.t, [...(bySpanish.get(f.t) || []), c]);
@@ -214,6 +214,7 @@ function word(c, lang) {
   for (const f of forms) {
     const line = el("div", {}, el("span", { lang }, f.t));
     if (f.g) line.append(" ", el("span", { class: "g" }, f.g));
+    if (f.f) line.append(", ", el("span", { lang }, f.f), " ", el("span", { class: "g" }, "f"));
     if (lang === "es" && f.n) line.append(el("small", {}, f.n));
     const [text, cls] = STATUS_NOTE[f.s] || [];
     if (text) line.append(el("small", { class: cls }, text));
@@ -350,7 +351,7 @@ function play(pool, asked) {
         const hidden = asked.includes(l) && !open.has(l);
         return el("div", { class: `line ${l}` }, el("span", {}, NAMES[l]), hidden
           ? el("div", {}, el("button", { class: "btn", "aria-label": `Show ${NAMES[l]}`, onclick: () => { open.add(l); draw(); } }, "Show"))
-          : el("span", { class: "word", lang: l }, ...forms.flatMap((f, n) => [n ? ", " : "", f.t, f.g ? el("span", { class: "g" }, ` ${f.g}`) : ""])));
+          : el("span", { class: "word", lang: l }, ...forms.flatMap((f, n) => [n ? ", " : "", f.t, ...(f.g ? [el("span", { class: "g" }, ` ${f.g}`)] : []), ...(f.f ? [", ", f.f, el("span", { class: "g" }, " f")] : [])])));
       };
       const order = [from, ...["en", ...CODES].filter(l => l !== from)];
       $("quiz").replaceChildren(el("div", { class: "panel card" }, el("p", { class: "count", style: "margin-top:0" }, `${i + 1} of ${deck.length}`),

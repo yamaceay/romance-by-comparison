@@ -1,0 +1,762 @@
+concept_id,lang,text,feminine
+abogado-a--lawyer,pt-BR,advogado,advogada
+abogado-a--lawyer,fr,avocat,avocate
+abogado-a--lawyer,it,avvocato,avvocata
+acogedor-a--cozy,fr,accueillant,accueillante
+alto-a--tall,pt-BR,alto,alta
+alto-a--tall,fr,grand,grande
+alto-a--tall,it,alto,alta
+amargo-a--bitter,pt-BR,amargo,amarga
+amargo-a--bitter,fr,amer,amère
+amargo-a--bitter,it,amaro,amara
+amueblado-a--furnished,pt-BR,mobiliado,mobiliada
+amueblado-a--furnished,fr,meublé,meublée
+amueblado-a--furnished,it,arredato,arredata
+antipatico-a--unfriendly,pt-BR,antipático,antipática
+antipatico-a--unfriendly,it,antipatico,antipatica
+arquitecto-a--architect,pt-BR,arquiteto,arquiteta
+arquitecto-a--architect,it,architetto,architetta
+atrevido-a--bold,pt-BR,atrevido,atrevida
+atrevido-a--bold,fr,audacieux,audacieuse
+autor-a--author,pt-BR,autor,autora
+autor-a--author,fr,auteur,autrice
+autor-a--author,it,autore,autrice
+bajo-a--short-height,pt-BR,baixo,baixa
+bajo-a--short-height,fr,petit,petite
+bajo-a--short-height,it,basso,bassa
+barato-a--inexpensive,pt-BR,barato,barata
+barato-a--inexpensive,it,economico,economica
+blanco-a--white,pt-BR,branco,branca
+blanco-a--white,fr,blanc,blanche
+blanco-a--white,it,bianco,bianca
+bohemio-a--bohemian,pt-BR,boêmio,boêmia
+bohemio-a--bohemian,it,bohémien,bohémienne
+bueno-a--good,pt-BR,bom,boa
+bueno-a--good,fr,bon,bonne
+bueno-a--good,it,buono,buona
+calvo-a--bald,it,calvo,calva
+camarero-a--waiter,pt-BR,garçom,garçonete
+camarero-a--waiter,fr,serveur,serveuse
+camarero-a--waiter,it,cameriere,cameriera
+carnicero-a--butcher,pt-BR,açougueiro,açougueira
+carnicero-a--butcher,fr,boucher,bouchère
+carnicero-a--butcher,it,macellaio,macellaia
+caro-a--expensive,pt-BR,caro,cara
+caro-a--expensive,fr,cher,chère
+caro-a--expensive,it,costoso,costosa
+castano-a--brown-hair,pt-BR,castanho,castanha
+castano-a--brown-hair,fr,châtain,châtaine
+castano-a--brown-hair,it,castano,castana
+chino-a--chinese,pt-BR,chinês,chinesa
+chino-a--chinese,fr,chinois,chinoise
+cientifico-a--scientist,it,scienziato,scienziata
+ciudadano-a--citizen,pt-BR,cidadão,cidadã
+ciudadano-a--citizen,fr,citoyen,citoyenne
+ciudadano-a--citizen,it,cittadino,cittadina
+claro-a--light,pt-BR,claro,clara
+claro-a--light,fr,clair,claire
+claro-a--light,it,chiaro,chiara
+cocinero-a--cook,pt-BR,cozinheiro,cozinheira
+cocinero-a--cook,fr,cuisinier,cuisinière
+cocinero-a--cook,it,cuoco,cuoca
+companero-a-de-clase--classmate,it,compagno di classe,compagna di classe
+competitivo-a--competitive,pt-BR,competitivo,competitiva
+competitivo-a--competitive,fr,compétitif,compétitive
+competitivo-a--competitive,it,competitivo,competitiva
+compositor-a--songwriter,pt-BR,compositor,compositora
+compositor-a--songwriter,fr,compositeur,compositrice
+compositor-a--songwriter,it,compositore,compositrice
+comprador-a--buyer,pt-BR,comprador,compradora
+comprador-a--buyer,fr,acheteur,acheteuse
+bien-comunicado-a--with-good-transport-links,pt-BR,bem servido de transporte,bem servida de transporte
+bien-comunicado-a--with-good-transport-links,fr,bien desservi,bien desservie
+bien-comunicado-a--with-good-transport-links,it,ben collegato,ben collegata
+mal-comunicado-a--with-poor-transport-links,pt-BR,mal servido de transporte,mal servida de transporte
+mal-comunicado-a--with-poor-transport-links,fr,mal desservi,mal desservie
+mal-comunicado-a--with-poor-transport-links,it,mal collegato,mal collegata
+conductor-a--driver,fr,conducteur,conductrice
+consumidor-a--consumer,pt-BR,consumidor,consumidora
+consumidor-a--consumer,fr,consommateur,consommatrice
+consumidor-a--consumer,it,consumatore,consumatrice
+contaminado-a--polluted,pt-BR,poluído,poluída
+contaminado-a--polluted,fr,pollué,polluée
+contaminado-a--polluted,it,inquinato,inquinata
+contento-a--happy,fr,heureux,heureuse
+contento-a--happy,it,contento,contenta
+corto-a--short-length,pt-BR,curto,curta
+corto-a--short-length,fr,court,courte
+corto-a--short-length,it,corto,corta
+creativo-a--creative,pt-BR,criativo,criativa
+creativo-a--creative,fr,créatif,créative
+creativo-a--creative,it,creativo,creativa
+decimo-a--tenth,pt-BR,décimo,décima
+decimo-a--tenth,it,decimo,decima
+delgado-a--thin,pt-BR,magro,magra
+delgado-a--thin,it,magro,magra
+dependiente-a--shop-assistant,pt-BR,vendedor,vendedora
+dependiente-a--shop-assistant,fr,vendeur,vendeuse
+dependiente-a--shop-assistant,it,commesso,commessa
+directo-a--direct,pt-BR,direto,direta
+directo-a--direct,fr,direct,directe
+directo-a--direct,it,diretto,diretta
+director-a--director,pt-BR,diretor,diretora
+director-a--director,fr,directeur,directrice
+director-a--director,it,direttore,direttrice
+director-a-de-cine--film-director,pt-BR,diretor de cinema,diretora de cinema
+director-a-de-cine--film-director,fr,réalisateur,réalisatrice
+director-a-de-colegio--school-principal,pt-BR,diretor da escola,diretora da escola
+director-a-de-colegio--school-principal,fr,directeur d'école,directrice d'école
+director-a-de-colegio--school-principal,it,direttore della scuola,direttrice della scuola
+director-a-de-instituto--high-school-principal,pt-BR,diretor de escola de ensino médio,diretora de escola de ensino médio
+director-a-de-instituto--high-school-principal,fr,proviseur,proviseure
+divertido-a--fun,pt-BR,divertido,divertida
+divertido-a--fun,fr,amusant,amusante
+emotivo-a--touching,fr,émouvant,émouvante
+empresario-a--businessperson,pt-BR,empresário,empresária
+empresario-a--businessperson,fr,entrepreneur,entrepreneuse
+empresario-a--businessperson,it,imprenditore,imprenditrice
+encantado-a--pleased,pt-BR,encantado,encantada
+encantado-a--pleased,fr,enchanté,enchantée
+encantado-a--pleased,it,lieto,lieta
+encantado-a-de-conocerle--pleased-to-meet-you,fr,enchanté de vous rencontrer,enchantée de vous rencontrer
+enfermero-a--nurse,pt-BR,enfermeiro,enfermeira
+enfermero-a--nurse,fr,infirmier,infirmière
+enfermero-a--nurse,it,infermiere,infermiera
+entrenador-a--coach,pt-BR,treinador,treinadora
+entrenador-a--coach,fr,entraîneur,entraîneuse
+entrenador-a--coach,it,allenatore,allenatrice
+escritor-a--writer,pt-BR,escritor,escritora
+escritor-a--writer,fr,écrivain,écrivaine
+escritor-a--writer,it,scrittore,scrittrice
+ese-a--that,pt-BR,esse,essa
+ese-a--that,fr,ce,cette
+ese-a--that,it,quello,quella
+este-a--this,pt-BR,este,esta
+este-a--this,fr,ce,cette
+este-a--this,it,questo,questa
+estrecho-a--tight,pt-BR,apertado,apertada
+estrecho-a--tight,fr,étroit,étroite
+estrecho-a--tight,it,stretto,stretta
+experto-a--expert,fr,expert,experte
+experto-a--expert,it,esperto,esperta
+farmaceutico-a--pharmacist,pt-BR,farmacêutico,farmacêutica
+farmaceutico-a--pharmacist,fr,pharmacien,pharmacienne
+feo-a--ugly,pt-BR,feio,feia
+feo-a--ugly,it,brutto,brutta
+frutero-a--greengrocer,pt-BR,verdureiro,verdureira
+frutero-a--greengrocer,fr,marchand de fruits et légumes,marchande de fruits et légumes
+frutero-a--greengrocer,it,fruttivendolo,fruttivendola
+ganador-a--winner,pt-BR,vencedor,vencedora
+ganador-a--winner,it,vincitore,vincitrice
+generoso-a--generous,pt-BR,generoso,generosa
+generoso-a--generous,fr,généreux,généreuse
+generoso-a--generous,it,generoso,generosa
+guapo-a--good-looking,pt-BR,bonito,bonita
+guapo-a--good-looking,fr,beau,belle
+guapo-a--good-looking,it,bello,bella
+honesto-a--honest,pt-BR,honesto,honesta
+honesto-a--honest,it,onesto,onesta
+hospitalario-a--hospitable,pt-BR,hospitaleiro,hospitaleira
+hospitalario-a--hospitable,fr,hospitalier,hospitalière
+humoristico-a--humorous,pt-BR,humorístico,humorística
+humoristico-a--humorous,it,umoristico,umoristica
+improvisador-a--improviser,pt-BR,improvisador,improvisadora
+improvisador-a--improviser,fr,improvisateur,improvisatrice
+improvisador-a--improviser,it,improvvisatore,improvvisatrice
+inmediato-a--immediate,pt-BR,imediato,imediata
+inmediato-a--immediate,fr,immédiat,immédiate
+inmediato-a--immediate,it,immediato,immediata
+ingeniero-a--engineer,pt-BR,engenheiro,engenheira
+ingeniero-a--engineer,fr,ingénieur,ingénieure
+ingeniero-a--engineer,it,ingegnere,ingegnera
+inquieto-a--restless,pt-BR,inquieto,inquieta
+inquieto-a--restless,fr,agité,agitée
+inquieto-a--restless,it,irrequieto,irrequieta
+italiano-a--italian,pt-BR,italiano,italiana
+italiano-a--italian,fr,italien,italienne
+italiano-a--italian,it,italiano,italiana
+jugador-a--player,pt-BR,jogador,jogadora
+jugador-a--player,fr,joueur,joueuse
+jugador-a--player,it,giocatore,giocatrice
+largo-a--long,pt-BR,longo,longa
+largo-a--long,fr,long,longue
+largo-a--long,it,lungo,lunga
+limpio-a--clean,pt-BR,limpo,limpa
+limpio-a--clean,it,pulito,pulita
+liso-a--straight-hair,pt-BR,liso,lisa
+liso-a--straight-hair,it,liscio,liscia
+medio-a--half,pt-BR,meio,meia
+medio-a--half,fr,demi,demie
+medio-a--half,it,mezzo,mezza
+medico-a--doctor,pt-BR,médico,médica
+medico-a--doctor,it,medico,medica
+ministro-a--minister,pt-BR,ministro,ministra
+ministro-a--minister,it,ministro,ministra
+moreno-a--dark-haired,pt-BR,moreno,morena
+moreno-a--dark-haired,fr,brun,brune
+moreno-a--dark-haired,it,moro,mora
+nadador-a--swimmer,pt-BR,nadador,nadadora
+nadador-a--swimmer,fr,nageur,nageuse
+nadador-a--swimmer,it,nuotatore,nuotatrice
+negro-a--black,pt-BR,preto,preta
+negro-a--black,fr,noir,noire
+negro-a--black,it,nero,nera
+nino-a--child,it,bambino,bambina
+nino-a-adoptado-a--adopted-child,fr,enfant adopté,enfant adoptée
+nino-a-adoptado-a--adopted-child,it,bambino adottato,bambina adottata
+noveno-a--ninth,pt-BR,nono,nona
+noveno-a--ninth,it,nono,nona
+nuevo-a--new,pt-BR,novo,nova
+nuevo-a--new,fr,nouveau,nouvelle
+nuevo-a--new,it,nuovo,nuova
+obeso-a--obese,pt-BR,obeso,obesa
+obeso-a--obese,it,obeso,obesa
+obligatorio-a--compulsory,pt-BR,obrigatório,obrigatória
+obligatorio-a--compulsory,it,obbligatorio,obbligatoria
+octavo-a--eighth,pt-BR,oitavo,oitava
+octavo-a--eighth,it,ottavo,ottava
+oftalmologo-a--ophthalmologist,it,oftalmologo,oftalmologa
+panadero-a--baker,pt-BR,padeiro,padeira
+panadero-a--baker,fr,boulanger,boulangère
+panadero-a--baker,it,panettiere,panettiera
+peluquero-a--hairdresser,pt-BR,cabeleireiro,cabeleireira
+peluquero-a--hairdresser,fr,coiffeur,coiffeuse
+peluquero-a--hairdresser,it,parrucchiere,parrucchiera
+pequeno-a--small,pt-BR,pequeno,pequena
+pequeno-a--small,fr,petit,petite
+pequeno-a--small,it,piccolo,piccola
+perezoso-a--lazy,pt-BR,preguiçoso,preguiçosa
+perezoso-a--lazy,fr,paresseux,paresseuse
+perezoso-a--lazy,it,pigro,pigra
+pintor-a--painter,pt-BR,pintor,pintora
+pintor-a--painter,it,pittore,pittrice
+plastico-a--plastic,pt-BR,plástico,plástica
+polemico-a--controversial,pt-BR,polêmico,polêmica
+polemico-a--controversial,it,polemico,polemica
+politico-a--politician,pt-BR,político,política
+politico-a--politician,fr,homme politique,femme politique
+politico-a--politician,it,politico,politica
+primero-a--first,pt-BR,primeiro,primeira
+primero-a--first,fr,premier,première
+primero-a--first,it,primo,prima
+primo-a--cousin,pt-BR,primo,prima
+primo-a--cousin,fr,cousin,cousine
+primo-a--cousin,it,cugino,cugina
+profesor-a--teacher-secondary-school,pt-BR,professor,professora
+profesor-a--teacher-secondary-school,fr,professeur,professeure
+propietario-a--owner,pt-BR,proprietário,proprietária
+propietario-a--owner,it,proprietario,proprietaria
+provocador-a--provocative,pt-BR,provocador,provocadora
+provocador-a--provocative,fr,provocateur,provocatrice
+provocador-a--provocative,it,provocatore,provocatrice
+psicologo-a--psychologist,pt-BR,psicólogo,psicóloga
+psicologo-a--psychologist,it,psicologo,psicologa
+publico-a--public,pt-BR,público,pública
+publico-a--public,fr,public,publique
+publico-a--public,it,pubblico,pubblica
+quinto-a--fifth,pt-BR,quinto,quinta
+quinto-a--fifth,it,quinto,quinta
+rico-a--rich,pt-BR,rico,rica
+rico-a--rich,it,ricco,ricca
+rico-a--delicious,pt-BR,delicioso,deliciosa
+rico-a--delicious,fr,délicieux,délicieuse
+rico-a--delicious,it,delizioso,deliziosa
+rizado-a--curly,pt-BR,cacheado,cacheada
+rizado-a--curly,fr,bouclé,bouclée
+rizado-a--curly,it,riccio,riccia
+rubio-a--blond,pt-BR,loiro,loira
+rubio-a--blond,fr,blond,blonde
+rubio-a--blond,it,biondo,bionda
+ruidoso-a--noisy,pt-BR,barulhento,barulhenta
+ruidoso-a--noisy,fr,bruyant,bruyante
+ruidoso-a--noisy,it,rumoroso,rumorosa
+salado-a--salty,pt-BR,salgado,salgada
+salado-a--salty,fr,salé,salée
+salado-a--salty,it,salato,salata
+segundo-a--second-ordinal,pt-BR,segundo,segunda
+segundo-a--second-ordinal,it,secondo,seconda
+septimo-a--seventh,pt-BR,sétimo,sétima
+septimo-a--seventh,it,settimo,settima
+ser-hablador-a--to-be-talkative,fr,être bavard,être bavarde
+ser-callado-a--to-be-quiet,pt-BR,ser calado,ser calada
+ser-callado-a--to-be-quiet,fr,être silencieux,être silencieuse
+ser-callado-a--to-be-quiet,it,essere silenzioso,essere silenziosa
+ser-introvertido-a--to-be-introverted,pt-BR,ser introvertido,ser introvertida
+ser-introvertido-a--to-be-introverted,fr,être introverti,être introvertie
+ser-introvertido-a--to-be-introverted,it,essere introverso,essere introversa
+ser-extrovertido-a--to-be-extroverted,pt-BR,ser extrovertido,ser extrovertida
+ser-extrovertido-a--to-be-extroverted,fr,être extraverti,être extravertie
+ser-extrovertido-a--to-be-extroverted,it,essere estroverso,essere estroversa
+ser-seguro-a--to-be-confident,pt-BR,ser seguro de si,ser segura de si
+ser-seguro-a--to-be-confident,fr,être sûr de soi,être sûre de soi
+ser-seguro-a--to-be-confident,it,essere sicuro di sé,essere sicura di sé
+ser-inseguro-a--to-be-insecure,pt-BR,ser inseguro,ser insegura
+ser-inseguro-a--to-be-insecure,fr,être peu sûr de soi,être peu sûre de soi
+ser-inseguro-a--to-be-insecure,it,essere insicuro,essere insicura
+ser-sincero-a--to-be-sincere,pt-BR,ser sincero,ser sincera
+ser-sincero-a--to-be-sincere,it,essere sincero,essere sincera
+ser-falso-a--to-be-false,pt-BR,ser falso,ser falsa
+ser-falso-a--to-be-false,fr,être faux,être fausse
+ser-falso-a--to-be-false,it,essere falso,essere falsa
+serio-a--serious,pt-BR,sério,séria
+serio-a--serious,fr,sérieux,sérieuse
+serio-a--serious,it,serio,seria
+sexto-a--sixth,pt-BR,sexto,sexta
+sexto-a--sixth,it,sesto,sesta
+simpatico-a--friendly,pt-BR,simpático,simpática
+simpatico-a--friendly,it,simpatico,simpatica
+solidario-a--supportive,pt-BR,solidário,solidária
+sucio-a--dirty,pt-BR,sujo,suja
+sucio-a--dirty,it,sporco,sporca
+tercero-a--third,pt-BR,terceiro,terceira
+tercero-a--third,it,terzo,terza
+timido-a--shy,pt-BR,tímido,tímida
+timido-a--shy,it,timido,timida
+todo-a--all,pt-BR,todo,toda
+todo-a--all,fr,tout,toute
+todo-a--all,it,tutto,tutta
+tonto-a--silly,pt-BR,tolo,tola
+tonto-a--silly,it,sciocco,sciocca
+trabajador-a--hardworking,pt-BR,trabalhador,trabalhadora
+trabajador-a--hardworking,fr,travailleur,travailleuse
+trabajador-a--hardworking,it,laborioso,laboriosa
+traductor-a--translator,pt-BR,tradutor,tradutora
+traductor-a--translator,fr,traducteur,traductrice
+traductor-a--translator,it,traduttore,traduttrice
+tranquilo-a--calm,pt-BR,tranquilo,tranquila
+tranquilo-a--calm,it,tranquillo,tranquilla
+vecino-a--neighbor,pt-BR,vizinho,vizinha
+vecino-a--neighbor,fr,voisin,voisine
+vecino-a--neighbor,it,vicino,vicina
+vendedor-a--salesperson,pt-BR,vendedor,vendedora
+vendedor-a--salesperson,fr,vendeur,vendeuse
+vendedor-a--salesperson,it,venditore,venditrice
+viejo-a--old,pt-BR,velho,velha
+viejo-a--old,fr,vieux,vieille
+viejo-a--old,it,vecchio,vecchia
+voluntario-a--volunteer,pt-BR,voluntário,voluntária
+voluntario-a--volunteer,it,volontario,volontaria
+estoy-perdido-a--i-m-lost,pt-BR,estou perdido,estou perdida
+estoy-perdido-a--i-m-lost,fr,je suis perdu,je suis perdue
+estoy-perdido-a--i-m-lost,it,mi sono perso,mi sono persa
+alto-a--loud,pt-BR,alto,alta
+alto-a--loud,fr,fort,forte
+alto-a--loud,it,alto,alta
+bajo-a--soft-quiet,pt-BR,baixo,baixa
+bajo-a--soft-quiet,fr,bas,basse
+bajo-a--soft-quiet,it,basso,bassa
+agudo-a--high-pitched,pt-BR,agudo,aguda
+agudo-a--high-pitched,fr,aigu,aiguë
+agudo-a--high-pitched,it,acuto,acuta
+melodioso-a--melodious,pt-BR,melodioso,melodiosa
+melodioso-a--melodious,fr,mélodieux,mélodieuse
+melodioso-a--melodious,it,melodioso,melodiosa
+armonico-a--harmonic,pt-BR,harmônico,harmônica
+armonico-a--harmonic,it,armonico,armonica
+sordo-a--deaf,pt-BR,surdo,surda
+sordo-a--deaf,fr,sourd,sourde
+sordo-a--deaf,it,sordo,sorda
+duro-a-de-oido--hard-of-hearing,fr,dur d'oreille,dure d'oreille
+duro-a-de-oido--hard-of-hearing,it,duro d'orecchi,dura d'orecchi
+apagado-a--dim,pt-BR,apagado,apagada
+apagado-a--dim,it,spento,spenta
+oscuro-a--dark,pt-BR,escuro,escura
+oscuro-a--dark,it,scuro,scura
+ciego-a--blind,pt-BR,cego,cega
+ciego-a--blind,it,cieco,cieca
+aspero-a--rough,pt-BR,áspero,áspera
+aspero-a--rough,fr,rugueux,rugueuse
+aspero-a--rough,it,ruvido,ruvida
+liso-a--smooth,pt-BR,liso,lisa
+liso-a--smooth,it,liscio,liscia
+rugoso-a--wrinkled,pt-BR,enrugado,enrugada
+rugoso-a--wrinkled,fr,ridé,ridée
+rugoso-a--wrinkled,it,rugoso,rugosa
+pegajoso-a--sticky,pt-BR,pegajoso,pegajosa
+pegajoso-a--sticky,fr,collant,collante
+pegajoso-a--sticky,it,appiccicoso,appiccicosa
+sedoso-a--silky,pt-BR,sedoso,sedosa
+sedoso-a--silky,fr,soyeux,soyeuse
+sedoso-a--silky,it,setoso,setosa
+esponjoso-a--spongy,pt-BR,esponjoso,esponjosa
+esponjoso-a--spongy,fr,spongieux,spongieuse
+esponjoso-a--spongy,it,spugnoso,spugnosa
+mullido-a--fluffy,pt-BR,fofo,fofa
+mullido-a--fluffy,fr,moelleux,moelleuse
+entumecido-a--numb,fr,engourdi,engourdie
+entumecido-a--numb,it,intorpidito,intorpidita
+apestoso-a--smelly,pt-BR,fedorento,fedorenta
+apestoso-a--smelly,fr,puant,puante
+fresco-a--fresh,pt-BR,fresco,fresca
+fresco-a--fresh,fr,frais,fraîche
+fresco-a--fresh,it,fresco,fresca
+humedo-a--damp,pt-BR,úmido,úmida
+humedo-a--damp,it,umido,umida
+podrido-a--rotten,fr,pourri,pourrie
+podrido-a--rotten,it,marcio,marcia
+ahumado-a--smoky,pt-BR,defumado,defumada
+ahumado-a--smoky,fr,fumé,fumée
+ahumado-a--smoky,it,affumicato,affumicata
+preocupado-a--worried,pt-BR,preocupado,preocupada
+preocupado-a--worried,fr,inquiet,inquiète
+preocupado-a--worried,it,preoccupato,preoccupata
+nervioso-a--nervous,pt-BR,nervoso,nervosa
+nervioso-a--nervous,fr,nerveux,nerveuse
+nervioso-a--nervous,it,nervoso,nervosa
+calmado-a--calm,pt-BR,calmo,calma
+calmado-a--calm,it,calmo,calma
+emocionado-a--excited,pt-BR,animado,animada
+emocionado-a--excited,fr,excité,excitée
+emocionado-a--excited,it,emozionato,emozionata
+ondulado-a--wavy,pt-BR,ondulado,ondulada
+ondulado-a--wavy,fr,ondulé,ondulée
+ondulado-a--wavy,it,ondulato,ondulata
+pelirrojo-a--red-haired,pt-BR,ruivo,ruiva
+pelirrojo-a--red-haired,fr,roux,rousse
+canoso-a--grey-haired,pt-BR,grisalho,grisalha
+canoso-a--grey-haired,fr,grisonnant,grisonnante
+canoso-a--grey-haired,it,brizzolato,brizzolata
+fino-a--fine-hair,pt-BR,fino,fina
+fino-a--fine-hair,fr,fin,fine
+fino-a--fine-hair,it,fino,fina
+escalado-a--layered,fr,dégradé,dégradée
+escalado-a--layered,it,scalato,scalata
+tenido-a--dyed,pt-BR,tingido,tingida
+tenido-a--dyed,fr,teint,teinte
+tenido-a--dyed,it,tinto,tinta
+encrespado-a--frizzy,pt-BR,frisado,frisada
+encrespado-a--frizzy,fr,frisottant,frisottante
+encrespado-a--frizzy,it,crespo,crespa
+esbelto-a--slender,pt-BR,esbelto,esbelta
+esbelto-a--slender,it,snello,snella
+flaco-a--skinny,pt-BR,magro,magra
+flaco-a--skinny,it,magro,magra
+menudo-a--petite,pt-BR,miúdo,miúda
+menudo-a--petite,fr,menu,menue
+menudo-a--petite,it,minuto,minuta
+hermoso-a--beautiful,pt-BR,lindo,linda
+hermoso-a--beautiful,fr,beau,belle
+hermoso-a--beautiful,it,bellissimo,bellissima
+bonito-a--pretty,pt-BR,bonito,bonita
+bonito-a--pretty,fr,joli,jolie
+bonito-a--pretty,it,carino,carina
+poco-atractivo-a--unattractive,fr,peu attrayant,peu attrayante
+atractivo-a--attractive,fr,attirant,attirante
+amarillo-a--yellow,pt-BR,amarelo,amarela
+amarillo-a--yellow,it,giallo,gialla
+rojo-a--red,pt-BR,vermelho,vermelha
+rojo-a--red,it,rosso,rossa
+morado-a--purple,pt-BR,roxo,roxa
+morado-a--purple,fr,violet,violette
+portero-a--doorman,pt-BR,porteiro,porteira
+portero-a--doorman,fr,portier,portière
+portero-a--doorman,it,portiere,portiera
+revisor-a--train-conductor,pt-BR,cobrador,cobradora
+revisor-a--train-conductor,fr,contrôleur,contrôleuse
+empleado-a-de-gasolinera--gas-station-attendant,it,benzinaio,benzinaia
+camionero-a--truck-driver,pt-BR,caminhoneiro,caminhoneira
+camionero-a--truck-driver,fr,camionneur,camionneuse
+consultor-a--consultant,pt-BR,consultor,consultora
+consultor-a--consultant,fr,consultant,consultante
+dueno-a--owner,pt-BR,dono,dona
+dueno-a--owner,it,proprietario,proprietaria
+bombero-a--firefighter,pt-BR,bombeiro,bombeira
+bombero-a--firefighter,fr,pompier,pompière
+campesino-a--farm-worker,pt-BR,camponês,camponesa
+campesino-a--farm-worker,fr,paysan,paysanne
+campesino-a--farm-worker,it,contadino,contadina
+carpintero-a--carpenter,pt-BR,carpinteiro,carpinteira
+carpintero-a--carpenter,fr,menuisier,menuisière
+cartero-a--postal-worker,pt-BR,carteiro,carteira
+cartero-a--postal-worker,fr,facteur,factrice
+cartero-a--postal-worker,it,postino,postina
+casero-a--landlord,pt-BR,proprietário,proprietária
+casero-a--landlord,it,padrone di casa,padrona di casa
+consejero-a--counselor,pt-BR,conselheiro,conselheira
+consejero-a--counselor,fr,conseiller,conseillère
+contable--accountant,pt-BR,contador,contadora
+empleado-a-domestico-a--domestic-worker,pt-BR,empregado doméstico,empregada doméstica
+empleado-a-domestico-a--domestic-worker,fr,employé domestique,employée domestique
+empleado-a-domestico-a--domestic-worker,it,collaboratore domestico,collaboratrice domestica
+redactor-a--editor,pt-BR,redator,redatora
+redactor-a--editor,fr,rédacteur,rédactrice
+redactor-a--editor,it,redattore,redattrice
+vaquero-a--cowboy,pt-BR,cowboy,cowgirl
+vaquero-a--cowboy,fr,cowboy,cowgirl
+vaquero-a--cowboy,it,cowboy,cowgirl
+granjero-a--farmer,pt-BR,fazendeiro,fazendeira
+granjero-a--farmer,fr,fermier,fermière
+granjero-a--farmer,it,agricoltore,agricoltrice
+jardinero-a--gardener,pt-BR,jardineiro,jardineira
+jardinero-a--gardener,fr,jardinier,jardinière
+jardinero-a--gardener,it,giardiniere,giardiniera
+lavandero-a--laundry-person,pt-BR,lavadeiro,lavadeira
+lavandero-a--laundry-person,fr,blanchisseur,blanchisseuse
+lavandero-a--laundry-person,it,lavandaio,lavandaia
+marinero-a--sailor,pt-BR,marinheiro,marinheira
+marinero-a--sailor,it,marinaio,marinaia
+mecanico-a--mechanic,pt-BR,mecânico,mecânica
+mecanico-a--mechanic,fr,mécanicien,mécanicienne
+mecanico-a--mechanic,it,meccanico,meccanica
+pastor-a--pastor-minister,pt-BR,pastor,pastora
+pastor-a--pastor-minister,fr,pasteur,pasteure
+pastor-a--pastor-minister,it,pastore,pastora
+pescador-a--fisherman,pt-BR,pescador,pescadora
+pescador-a--fisherman,fr,pêcheur,pêcheuse
+pescador-a--fisherman,it,pescatore,pescatrice
+fontanero-a--plumber,pt-BR,encanador,encanadora
+fontanero-a--plumber,fr,plombier,plombière
+fontanero-a--plumber,it,idraulico,idraulica
+programador-a--computer-programmer,pt-BR,programador,programadora
+programador-a--computer-programmer,fr,programmeur,programmeuse
+programador-a--computer-programmer,it,programmatore,programmatrice
+quimico-a--chemist,pt-BR,químico,química
+quimico-a--chemist,it,chimico,chimica
+ranchero-a--rancher,pt-BR,fazendeiro,fazendeira
+ranchero-a--rancher,it,allevatore,allevatrice
+investigador-a--researcher,pt-BR,pesquisador,pesquisadora
+investigador-a--researcher,fr,chercheur,chercheuse
+investigador-a--researcher,it,ricercatore,ricercatrice
+tecnico-a-de-reparaciones--repair-technician,pt-BR,técnico de reparos,técnica de reparos
+tecnico-a-de-reparaciones--repair-technician,fr,technicien de réparation,technicienne de réparation
+tecnico-a-de-reparaciones--repair-technician,it,tecnico riparatore,tecnica riparatrice
+tecnico-a-de-laboratorio--lab-technician,pt-BR,técnico de laboratório,técnica de laboratório
+tecnico-a-de-laboratorio--lab-technician,fr,technicien de laboratoire,technicienne de laboratoire
+tecnico-a-de-laboratorio--lab-technician,it,tecnico di laboratorio,tecnica di laboratorio
+trabajador-a-de-fabrica--factory-worker,pt-BR,operário,operária
+trabajador-a-de-fabrica--factory-worker,fr,ouvrier d'usine,ouvrière d'usine
+trabajador-a-de-fabrica--factory-worker,it,operaio,operaia
+veterinario-a--veterinarian,pt-BR,veterinário,veterinária
+veterinario-a--veterinarian,it,veterinario,veterinaria
+maestro-a--teacher-primary-school,pt-BR,professor,professora
+maestro-a--teacher-primary-school,fr,maître,maîtresse
+maestro-a--teacher-primary-school,it,maestro,maestra
+director-a--principal,pt-BR,diretor,diretora
+director-a--principal,fr,directeur,directrice
+alumno-a--student,pt-BR,aluno,aluna
+alumno-a--student,it,studente,studentessa
+desordenado-a--messy,pt-BR,desordenado,desordenada
+desordenado-a--messy,fr,désordonné,désordonnée
+desordenado-a--messy,it,disordinato,disordinata
+almacenero-a--grocer,pt-BR,merceeiro,merceeira
+almacenero-a--grocer,fr,épicier,épicière
+almacenero-a--grocer,it,droghiere,droghiera
+comerciante-a--merchant,fr,commerçant,commerçante
+tendero-a--shopkeeper,fr,commerçant,commerçante
+cajero-a--cashier,fr,caissier,caissière
+cajero-a--cashier,it,cassiere,cassiera
+doctor-a--doctor,pt-BR,doutor,doutora
+doctor-a--doctor,fr,docteur,docteure
+doctor-a--doctor,it,dottore,dottoressa
+quiropractico-a--chiropractor,fr,chiropracteur,chiropractrice
+quiropractico-a--chiropractor,it,chiropratico,chiropratica
+sabroso-a--tasty,pt-BR,saboroso,saborosa
+sabroso-a--tasty,fr,savoureux,savoureuse
+sabroso-a--tasty,it,saporito,saporita
+soso-a--bland,pt-BR,insosso,insossa
+soso-a--bland,it,insipido,insipida
+gordo-a--fat,pt-BR,gordo,gorda
+gordo-a--fat,fr,gros,grosse
+gordo-a--fat,it,grasso,grassa
+estoy-enfermo-a--i-m-sick,it,sono malato,sono malata
+enfadado-a--angry,pt-BR,zangado,zangada
+enfadado-a--angry,fr,fâché,fâchée
+enfadado-a--angry,it,arrabbiato,arrabbiata
+aburrido-a--bored,pt-BR,entediado,entediada
+aburrido-a--bored,it,annoiato,annoiata
+aburrido-a--boring,pt-BR,chato,chata
+aburrido-a--boring,fr,ennuyeux,ennuyeuse
+aburrido-a--boring,it,noioso,noiosa
+cansado-a--tired,pt-BR,cansado,cansada
+cansado-a--tired,fr,fatigué,fatiguée
+cansado-a--tired,it,stanco,stanca
+relajado-a--relaxed,pt-BR,relaxado,relaxada
+relajado-a--relaxed,fr,détendu,détendue
+relajado-a--relaxed,it,rilassato,rilassata
+rapido-a--fast,pt-BR,rápido,rápida
+lento-a--slow,pt-BR,lento,lenta
+lento-a--slow,fr,lent,lente
+lento-a--slow,it,lento,lenta
+malo-a--bad,fr,mauvais,mauvaise
+malo-a--bad,it,cattivo,cattiva
+estoy-cansado-a--i-m-tired,pt-BR,estou cansado,estou cansada
+estoy-cansado-a--i-m-tired,fr,je suis fatigué,je suis fatiguée
+estoy-cansado-a--i-m-tired,it,sono stanco,sono stanca
+famoso-a--famous,pt-BR,famoso,famosa
+famoso-a--famous,it,famoso,famosa
+seco-a--dry,pt-BR,seco,seca
+seco-a--dry,fr,sec,sèche
+seco-a--dry,it,secco,secca
+duro-a--hard,pt-BR,duro,dura
+duro-a--hard,fr,dur,dure
+duro-a--hard,it,duro,dura
+abierto-a--open,pt-BR,aberto,aberta
+abierto-a--open,fr,ouvert,ouverte
+abierto-a--open,it,aperto,aperta
+ordenado-a--tidy,pt-BR,arrumado,arrumada
+ordenado-a--tidy,fr,rangé,rangée
+ordenado-a--tidy,it,ordinato,ordinata
+arbitro--referee,es,árbitro,árbitra
+arbitro--referee,pt-BR,árbitro,árbitra
+arbitro--referee,it,arbitro,arbitra
+cantante--singer,pt-BR,cantor,cantora
+cantante--singer,fr,chanteur,chanteuse
+cliente--customer,es,cliente,clienta
+cliente--customer,fr,client,cliente
+comercial--commercial,fr,commercial,commerciale
+comercial--sales-representative,fr,commercial,commerciale
+contaminante--polluting,fr,polluant,polluante
+conviviente--cohabitant,fr,cohabitant,cohabitante
+cooperante--aid-worker,pt-BR,agente humanitário,agente humanitária
+cooperante--aid-worker,fr,coopérant,coopérante
+deportista--athlete,fr,sportif,sportive
+deportista--athlete,it,sportivo,sportiva
+estudiante--student,fr,étudiant,étudiante
+estudiante--student,it,studente,studentessa
+futbolista--soccer-player,fr,footballeur,footballeuse
+futbolista--soccer-player,it,calciatore,calciatrice
+habitante--resident,fr,habitant,habitante
+impactante--impressive,fr,impressionnant,impressionnante
+inteligente--intelligent,fr,intelligent,intelligente
+mayor--older,pt-BR,mais velho,mais velha
+mayor--older,fr,plus âgé,plus âgée
+mayor--bigger,fr,plus grand,plus grande
+novelista--novelist,fr,romancier,romancière
+novelista--novelist,it,romanziere,romanziera
+original--original,fr,original,originale
+paciente--patient,fr,patient,patiente
+pareja--partner,pt-BR,parceiro,parceira
+picante--spicy,fr,épicé,épicée
+poeta--poet,it,poeta,poetessa
+publicista--advertising-agent,pt-BR,publicitário,publicitária
+publicista--advertising-agent,it,pubblicitario,pubblicitaria
+puntual--on-time,fr,ponctuel,ponctuelle
+sugerente--suggestive,pt-BR,sugestivo,sugestiva
+sugerente--suggestive,fr,suggestif,suggestive
+taxista--taxi-driver,fr,chauffeur de taxi,chauffeuse de taxi
+tenista--tennis-player,fr,joueur de tennis,joueuse de tennis
+usuario--user,es,usuario,usuaria
+usuario--user,pt-BR,usuário,usuária
+usuario--user,fr,utilisateur,utilisatrice
+ensordecedor--deafening,es,ensordecedor,ensordecedora
+ensordecedor--deafening,pt-BR,ensurdecedor,ensurdecedora
+ensordecedor--deafening,fr,assourdissant,assourdissante
+brillante--bright,fr,brillant,brillante
+punzante--sharp,pt-BR,pontiagudo,pontiaguda
+punzante--sharp,fr,pointu,pointue
+punzante--sharp,it,appuntito,appuntita
+abundante--thick-hair,pt-BR,cheio,cheia
+abundante--thick-hair,fr,épais,épaisse
+abundante--thick-hair,it,folto,folta
+saludable--healthy,fr,sain,saine
+saludable--healthy,it,sano,sana
+brillante--shiny,fr,brillant,brillante
+brillante--shiny,it,lucido,lucida
+impresionante--stunning,fr,impressionnant,impressionnante
+impresionante--stunning,it,splendido,splendida
+jefe--boss,es,jefe,jefa
+jefe--boss,fr,chef,cheffe
+empleado--employee,es,empleado,empleada
+empleado--employee,pt-BR,empregado,empregada
+empleado--employee,fr,employé,employée
+albanil--construction-worker,fr,maçon,maçonne
+albanil--construction-worker,it,muratore,muratrice
+electricista--electrician,fr,électricien,électricienne
+gerente--manager,fr,gérant,gérante
+gerente--manager,it,gestore,gestrice
+juez--judge,es,juez,jueza
+juez--judge,pt-BR,juiz,juíza
+policia--police-officer,fr,policier,policière
+policia--police-officer,it,poliziotto,poliziotta
+paramedico--paramedic,es,paramédico,paramédica
+paramedico--paramedic,pt-BR,paramédico,paramédica
+paramedico--paramedic,fr,ambulancier,ambulancière
+paramedico--paramedic,it,paramedico,paramedica
+importante--important,fr,important,importante
+alegre--happy,fr,joyeux,joyeuse
+alegre--happy,it,allegro,allegra
+ancho--wide,es,ancho,ancha
+ancho--wide,pt-BR,largo,larga
+ancho--wide,it,largo,larga
+azul--blue,fr,bleu,bleue
+creador-de-contenidos--content-creator,es,creador de contenidos,creadora de contenidos
+creador-de-contenidos--content-creator,pt-BR,criador de conteúdo,criadora de conteúdo
+creador-de-contenidos--content-creator,fr,créateur de contenu,créatrice de contenu
+creador-de-contenidos--content-creator,it,creatore di contenuti,creatrice di contenuti
+cuatrocientos--four-hundred,es,cuatrocientos,cuatrocientas
+cuatrocientos--four-hundred,pt-BR,quatrocentos,quatrocentas
+dos--two,pt-BR,dois,duas
+doscientos--two-hundred,es,doscientos,doscientas
+doscientos--two-hundred,pt-BR,duzentos,duzentas
+dulce--sweet,fr,sucré,sucrée
+estar-aburrido--to-be-bored,es,estar aburrido,estar aburrida
+estar-aburrido--to-be-bored,pt-BR,estar entediado,estar entediada
+estar-aburrido--to-be-bored,it,essere annoiato,essere annoiata
+estar-asustado--to-be-scared,es,estar asustado,estar asustada
+estar-asustado--to-be-scared,pt-BR,estar assustado,estar assustada
+estar-asustado--to-be-scared,fr,être effrayé,être effrayée
+estar-asustado--to-be-scared,it,essere spaventato,essere spaventata
+estar-deprimido--to-be-depressed,es,estar deprimido,estar deprimida
+estar-deprimido--to-be-depressed,pt-BR,estar deprimido,estar deprimida
+estar-deprimido--to-be-depressed,fr,être déprimé,être déprimée
+estar-deprimido--to-be-depressed,it,essere depresso,essere depressa
+estar-enamorado--to-be-in-love,es,estar enamorado,estar enamorada
+estar-enamorado--to-be-in-love,pt-BR,estar apaixonado,estar apaixonada
+estar-enamorado--to-be-in-love,fr,être amoureux,être amoureuse
+estar-enamorado--to-be-in-love,it,essere innamorato,essere innamorata
+estar-estresado--to-be-stressed,es,estar estresado,estar estresada
+estar-estresado--to-be-stressed,pt-BR,estar estressado,estar estressada
+estar-estresado--to-be-stressed,fr,être stressé,être stressée
+estar-estresado--to-be-stressed,it,essere stressato,essere stressata
+gracias--thank-you,pt-BR,obrigado,obrigada
+grande--big,fr,grand,grande
+guia-turistico--tourist-guide,es,guía turístico,guía turística
+novecientos--nine-hundred,es,novecientos,novecientas
+novecientos--nine-hundred,pt-BR,novecentos,novecentas
+ochocientos--eight-hundred,es,ochocientos,ochocientas
+ochocientos--eight-hundred,pt-BR,oitocentos,oitocentas
+pareja-de-hecho--common-law-partner,pt-BR,parceiro em união estável,parceira em união estável
+pareja-de-hecho--common-law-partner,fr,concubin,concubine
+quinientos--five-hundred,es,quinientos,quinientas
+quinientos--five-hundred,pt-BR,quinhentos,quinhentas
+seiscientos--six-hundred,es,seiscientos,seiscientas
+seiscientos--six-hundred,pt-BR,seiscentos,seiscentas
+ser-amable--to-be-kind,fr,être gentil,être gentille
+hacerse-socio-de-un-club--to-become-a-member-of-a-club,es,hacerse socio de un club,hacerse socia de un club
+hacerse-socio-de-un-club--to-become-a-member-of-a-club,pt-BR,tornar-se sócio de um clube,tornar-se sócia de um clube
+hacerse-socio-de-un-club--to-become-a-member-of-a-club,it,diventare socio di un club,diventare socia di un club
+ser-arrogante--to-be-arrogant,fr,être arrogant,être arrogante
+setecientos--seven-hundred,es,setecientos,setecientas
+setecientos--seven-hundred,pt-BR,setecentos,setecentas
+totalmente-equipado--fully-furnished,es,totalmente equipado,totalmente equipada
+totalmente-equipado--fully-furnished,pt-BR,totalmente equipado,totalmente equipada
+totalmente-equipado--fully-furnished,fr,entièrement équipé,entièrement équipée
+totalmente-equipado--fully-furnished,it,completamente attrezzato,completamente attrezzata
+trescientos--three-hundred,es,trescientos,trescientas
+trescientos--three-hundred,pt-BR,trezentos,trezentas
+uno--one,es,uno,una
+uno--one,pt-BR,um,uma
+uno--one,fr,un,une
+uno--one,it,uno,una
+verde--green,fr,vert,verte
+como-esta-usted--how-are-you-formal,pt-BR,como o senhor está?,como a senhora está?
+usted--you-formal-singular,pt-BR,o senhor,a senhora
+nosotros--we,es,nosotros,nosotras
+de-colores--colorful,pt-BR,colorido,colorida
+de-colores--colorful,fr,coloré,colorée
+de-colores--colorful,it,colorato,colorata
+suave--soft,pt-BR,macio,macia
+suave--soft,fr,doux,douce
+suave--soft,it,morbido,morbida
+feliz--happy,fr,heureux,heureuse
+gris--grey,pt-BR,cinzento,cinzenta
+gris--grey,fr,gris,grise
+gris--grey,it,grigio,grigia
+pirata-informatico--hacker,es,pirata informático,pirata informática
+pirata-informatico--hacker,it,pirata informatico,pirata informatica
+medico-especialista--medical-specialist,es,médico especialista,médica especialista
+medico-especialista--medical-specialist,pt-BR,médico especialista,médica especialista
+medico-especialista--medical-specialist,it,medico specialista,medica specialista
+fuerte--strong,fr,fort,forte
+debil--weak,pt-BR,fraco,fraca
+muchas-gracias--thank-you-very-much,pt-BR,Muito obrigado!,Muito obrigada!

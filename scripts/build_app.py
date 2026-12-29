@@ -27,14 +27,18 @@ def load():
     for c in read("concepts.csv"):
         concepts[c["id"]] = {"id": c["id"], "en": c["meaning_en"], "kind": c["kind"], "pos": c["part_of_speech"],
                              "units": [int(u) for u in split(c["unit"])], "cats": split(c["category"]), "forms": {}}
+    feminine = {(f["concept_id"], f["lang"], f["text"]): f["feminine"] for f in read("feminine_forms.csv")}
     for f in read("forms.csv"):
         where = f"forms.csv: {f['concept_id']} {f['lang']}"
         if f["concept_id"] not in concepts:
             sys.exit(f"{where}: no such concept")
         if f["lang"] not in LANGS or f["status"] not in STATUSES or not f["text"]:
             sys.exit(f"{where}: bad language, status or empty text")
-        form = {"t": f["text"], "s": f["status"], "g": f["gender"], "n": f["note"]}
+        fem = feminine.pop((f["concept_id"], f["lang"], f["text"]), "")
+        form = {"t": f["text"], "f": fem, "s": f["status"], "g": f["gender"], "n": f["note"]}
         concepts[f["concept_id"]]["forms"].setdefault(f["lang"], []).append({k: v for k, v in form.items() if v})
+    if feminine:  # the masculine word was changed, so its feminine needs a look too
+        print(f"Warning: {len(feminine)} feminine forms belong to no current word, such as {next(iter(feminine))}")
     if bare := [i for i, c in concepts.items() if "es" not in c["forms"]]:
         sys.exit(f"Concepts without a Spanish form: {bare[:5]}")
     friends = read("false_friends.csv")
