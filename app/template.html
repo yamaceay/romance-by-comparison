@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Romance by comparison</title>
+<meta name="claude:search" content="A vocabulary table that shows Spanish, Brazilian Portuguese, French and Italian side by side, with English meanings and noun genders. Search and filter the words, practise them in a quiz, and read a list of false friends. A language-learning dictionary and flashcard page.">
+<link rel="icon" href="data:,">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #f6f7f8; --panel: #fff; --ink: #1b2330; --soft: #5a6473; --line: #d9dee5; --hover: #eef1f5;
+  --accent: #2b4a8b; --on-accent: #fff; --warn: #8a4b00; --ok: #1d6b45;
+  --es: #b23a22; --pt: #1d7347; --fr: #2c55ad; --it: #7d5a00;
+  --word: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme=light]) {
+    --bg: #12161d; --panel: #1a2029; --ink: #e8ebf0; --soft: #a0aab8; --line: #303946; --hover: #232b36;
+    --accent: #9db8f2; --on-accent: #12161d; --warn: #f0b266; --ok: #7fd0a5;
+    --es: #f0907b; --pt: #78cc9e; --fr: #93b3f5; --it: #dcb85a;
+  }
+}
+/* A host page can set the theme itself. */
+:root[data-theme=light] { color-scheme: light; }
+:root[data-theme=dark] {
+  color-scheme: dark;
+  --bg: #12161d; --panel: #1a2029; --ink: #e8ebf0; --soft: #a0aab8; --line: #303946; --hover: #232b36;
+  --accent: #9db8f2; --on-accent: #12161d; --warn: #f0b266; --ok: #7fd0a5;
+  --es: #f0907b; --pt: #78cc9e; --fr: #93b3f5; --it: #dcb85a;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.45 system-ui, sans-serif; }
+main, header { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 28px; padding-top: 20px; }
+h1 { font: 600 1.5rem/1.2 var(--word); margin: 0; }
+h2 { font: 600 1.25rem/1.3 var(--word); margin: 0 0 8px; }
+nav { display: flex; gap: 4px; }
+button, select, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+nav button { background: none; border: 0; border-bottom: 3px solid transparent; padding: 10px 12px; color: var(--soft); }
+nav button[aria-current] { color: var(--ink); border-color: var(--accent); font-weight: 600; }
+.notice { margin: 16px 0 0; padding: 10px 14px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; color: var(--soft); }
+.filters { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0 8px; align-items: end; }
+.filters label { display: grid; gap: 3px; font-size: .85rem; color: var(--soft); }
+.filters .search { flex: 1 1 240px; }
+select, input[type=search] { width: 100%; min-height: 42px; padding: 6px 10px; background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: 8px; font-size: 1rem; }
+.filters select { max-width: 210px; }
+.btn { min-height: 42px; padding: 6px 16px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); }
+.btn:hover { background: var(--hover); }
+.btn.primary { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.btn:disabled { opacity: .5; cursor: default; }
+.count { color: var(--soft); margin: 8px 0; min-height: 1.45em; }
+.es { --lang: var(--es); } .pt-BR { --lang: var(--pt); } .fr { --lang: var(--fr); } .it { --lang: var(--it); }
+
+.grid { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+.row { display: grid; grid-template-columns: 1.15fr repeat(4, 1fr) 44px; border-top: 1px solid var(--line); }
+.row > div { padding: 10px 12px; min-width: 0; overflow-wrap: anywhere; }
+.head { position: sticky; top: 0; z-index: 1; border-top: 0; background: var(--panel); border-radius: 8px 8px 0 0; font-size: .85rem; font-weight: 600; }
+.head > div { border-bottom: 3px solid var(--lang, var(--line)); color: var(--lang, var(--soft)); }
+.word { font: 1.12rem/1.35 var(--word); }
+.word small, .meaning small { font: .8rem/1.3 system-ui, sans-serif; color: var(--soft); display: block; }
+.g { font: italic .85rem system-ui, sans-serif; color: var(--soft); }
+.none { color: var(--soft); }
+small.warn { color: var(--warn); } small.ok { color: var(--ok); }
+.more { width: 44px; min-height: 44px; border: 0; background: none; color: var(--soft); font-size: 1.1rem; }
+.more[aria-expanded=true] { transform: rotate(90deg); }
+.detail { padding: 4px 14px 16px; border-top: 1px dashed var(--line); background: var(--bg); }
+.grid > div:last-child > .detail { border-radius: 0 0 8px 8px; }
+.detail dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16px; margin: 10px 0 0; }
+.detail dt { color: var(--soft); } .detail dd { margin: 0; }
+.link { border: 0; background: none; padding: 0; color: var(--accent); text-decoration: underline; font-family: var(--word); }
+.empty { padding: 32px 16px; text-align: center; color: var(--soft); }
+.center { text-align: center; margin: 16px 0 40px; }
+
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 20px; margin: 16px 0 40px; }
+.setup { display: grid; gap: 18px; max-width: 620px; }
+fieldset { border: 0; margin: 0; padding: 0; } legend { font-weight: 600; padding: 0 0 6px; }
+.checks { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.checks label { display: flex; gap: 8px; align-items: center; min-height: 40px; }
+.checks input { width: 20px; height: 20px; accent-color: var(--accent); }
+.off { color: var(--soft); }
+.card { max-width: 620px; margin: 0 auto; }
+.card .line { display: grid; grid-template-columns: 110px 1fr; gap: 12px; align-items: center; min-height: 60px; border-top: 1px solid var(--line); }
+.card .line > span:first-child { color: var(--lang, var(--soft)); font-size: .9rem; font-weight: 600; }
+.card .word { font-size: 1.4rem; overflow-wrap: anywhere; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.ff { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 14px 0; border-top: 1px solid var(--line); }
+.ff span { font-size: .85rem; color: var(--lang); font-weight: 600; }
+.ff p { margin: 0; }
+.ff .right { color: var(--soft); font-size: .9rem; }
+
+@media (max-width: 760px) {
+  main, header { padding-left: 12px; padding-right: 12px; }
+  .filters label { flex: 1 1 140px; } .filters select { max-width: none; }
+  .head { display: none; }
+  .row { grid-template-columns: 1fr 1fr; position: relative; padding: 8px 0; }
+  .row > div { padding: 6px 12px; }
+  .row .meaning { grid-column: 1 / -1; padding-right: 56px; font-weight: 600; }
+  .row .meaning small { font-weight: 400; }
+  .row .word::before { content: attr(data-name); display: block; font: 600 .75rem system-ui, sans-serif; color: var(--lang); }
+  .row .toggle { position: absolute; right: 4px; top: 4px; padding: 0; }
+  .card .line { grid-template-columns: 90px 1fr; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Romance by comparison</h1>
+  <nav aria-label="Sections">
+    <button data-view="compare" aria-current="page">Compare</button>
+    <button data-view="quiz">Quiz</button>
+    <button data-view="friends">False friends</button>
+  </nav>
+</header>
+<main>
+  <p class="notice" id="notice" hidden></p>
+
+  <div class="filters" id="filters">
+    <label class="search">Search in any language<input type="search" id="q" autocomplete="off" spellcheck="false"></label>
+    <label>Unit<select id="unit"></select></label>
+    <label>Topic<select id="cat"></select></label>
+    <label>Type<select id="kind"></select></label>
+    <label>Checked<select id="status"></select></label>
+    <button class="btn" id="clear" hidden>Clear filters</button>
+  </div>
+
+  <section id="compare" aria-label="Compare">
+    <p class="count" id="count" role="status"></p>
+    <div class="grid" id="grid"></div>
+    <div class="center"><button class="btn" id="show-more" hidden></button></div>
+  </section>
+  <section id="quiz" aria-label="Quiz" hidden></section>
+  <section id="friends" aria-label="False friends" hidden></section>
+</main>
+<noscript>This page needs JavaScript.</noscript>
+
+<script>
+"use strict";
+const DATA = /*DATA*/null;
+const LANGS = { es: "Spanish", "pt-BR": "Portuguese", fr: "French", it: "Italian" };
+const CODES = Object.keys(LANGS);
+const KINDS = { word: "Words", phrase: "Phrases", sentence: "Sentences" };
+const STATUS_NOTE = {
+  agreed: ["Two sources agree, not reviewed", ""], conflict: ["Sources disagree", "warn"],
+  draft: ["Draft: machine translation, read twice", "warn"], reviewed: ["Reviewed", ""], verified: ["Verified by a person", "ok"],
+};
+const RELATIONS = { synonym: "Synonyms", antonym: "Opposites", associated: "Goes with", word_family: "Word family" };
+const PAGE = 100, ROUND = 20;
+const $ = id => document.getElementById(id);
+
+function el(tag, props = {}, ...children) {
+  const node = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) {
+    if (k.startsWith("on")) node.addEventListener(k.slice(2), v);
+    else if (v === true) node.setAttribute(k, "");
+    else if (v !== false && v != null) node.setAttribute(k, v);
+  }
+  node.append(...children.filter(c => c != null));
+  return node;
+}
+const fold = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
+  .replace(/œ/g, "oe").replace(/æ/g, "ae").replace(/’/g, "'").replace(/[¿¡?!.,…]/g, " ").replace(/\s+/g, " ").trim();
+// abogado/a is also found as "abogado" and "abogada", director/a as "directora"
+const spellings = s => s.includes("/a") ? [s, s.replace(/\/as?\b/g, ""), s.replace(/[oe]?\/a/g, "a")] : [s];
+
+for (const c of DATA.concepts)
+  c.keys = [...new Set([c.en, ...Object.values(c.forms).flat().map(f => f.t)].flatMap(spellings).map(fold))];
+const bySpanish = new Map();
+for (const c of DATA.concepts) for (const f of c.forms.es)
+  bySpanish.set(f.t, [...(bySpanish.get(f.t) || []), c]);
+const relations = new Map();
+for (const [a, kind, b] of DATA.relations) {
+  const link = (from, to) => relations.set(from, [...(relations.get(from) || []), [kind, to]]);
+  link(a, b); link(b, a);
+}
+const friends = new Map();
+for (const f of DATA.friends) for (const key of [f.es, f.es.replace(/o$/, "o/a")])
+  friends.set(key, [...(friends.get(key) || []), f]);
+const translated = CODES.filter(l => DATA.concepts.some(c => c.forms[l]));
+
+// --- Filters -------------------------------------------------------------------
+function options(select, all, pairs) {
+  select.append(el("option", { value: "" }, all), ...pairs.map(([v, t]) => el("option", { value: v }, t)));
+}
+options($("unit"), "All units", [...new Set(DATA.concepts.flatMap(c => c.units))].sort((a, b) => a - b)
+  .map(u => [u, `Unit ${u}`]).concat([["none", "No unit"]]));
+options($("cat"), "All topics", [...new Set(DATA.concepts.flatMap(c => c.cats))].sort().map(c => [c, c]));
+options($("kind"), "All types", Object.entries(KINDS));
+options($("status"), "Any status", [["missing", "Translation missing"], ["conflict", "Sources disagree"],
+  ["agreed", "Two sources agree"], ["draft", "Draft"], ["reviewed", "Reviewed"], ["verified", "Verified by a person"]]);
+const FILTERS = ["q", "unit", "cat", "kind", "status"];
+
+function selection() {
+  const q = fold($("q").value), unit = $("unit").value, cat = $("cat").value, kind = $("kind").value, status = $("status").value;
+  let list = DATA.concepts.filter(c =>
+    (!unit || (unit === "none" ? !c.units.length : c.units.includes(+unit))) &&
+    (!cat || c.cats.includes(cat)) && (!kind || c.kind === kind) &&
+    (!status || (status === "missing" ? CODES.some(l => !c.forms[l]) : Object.values(c.forms).flat().some(f => f.s === status))));
+  if (q) {
+    const rank = c => Math.min(...c.keys.map(k => k === q || k === "to " + q ? 0 : k.startsWith(q) ? 1 : (" " + k).includes(" " + q) ? 2 : k.includes(q) ? 3 : 9));
+    list = list.map(c => [rank(c), c]).filter(([r]) => r < 9).sort((a, b) => a[0] - b[0]).map(([, c]) => c);
+  }
+  return list;
+}
+
+// --- Compare -------------------------------------------------------------------
+function word(c, lang) {
+  const cell = el("div", { class: `word ${lang}`, "data-name": LANGS[lang] });
+  const forms = c.forms[lang];
+  if (!forms) { cell.append(el("span", { class: "none", role: "img", "aria-label": "Not translated yet" }, "–")); return cell; }
+  for (const f of forms) {
+    const line = el("div", {}, el("span", { lang }, f.t));
+    if (f.g) line.append(" ", el("span", { class: "g" }, f.g));
+    if (lang === "es" && f.n) line.append(el("small", {}, f.n));
+    const [text, cls] = STATUS_NOTE[f.s] || [];
+    if (text) line.append(el("small", { class: cls }, text));
+    cell.append(line);
+  }
+  return cell;
+}
+function search(text) {
+  for (const id of FILTERS) $(id).value = "";
+  $("q").value = text;
+  show("compare"); update(); $("q").focus();
+}
+function detail(c) {
+  const dl = el("dl"), add = (t, ...d) => dl.append(el("dt", {}, t), el("dd", {}, ...d));
+  add("Type", c.pos || c.kind);
+  if (c.units.length) add("Unit", c.units.join(", "));
+  if (c.cats.length) add("Topic", c.cats.join(", "));
+  for (const l of CODES.slice(1)) for (const f of c.forms[l] || []) if (f.n) add(`${LANGS[l]} note`, f.n);
+  const groups = new Map();
+  for (const f of c.forms.es) for (const [kind, other] of relations.get(f.t) || [])
+    groups.set(kind, new Set([...(groups.get(kind) || []), other]));
+  for (const [kind, words] of groups) add(RELATIONS[kind], ...[...words].flatMap((w, i) => [i ? ", " : "",
+    bySpanish.has(w) ? el("button", { class: "link", lang: "es", onclick: () => search(w) }, w) : el("span", { class: "word", lang: "es" }, w)]));
+  for (const f of falseFriends(c)) add("False friend", `${LANGS[f.lang]} `, el("i", { lang: f.lang }, f.text), ` means “${f.meaning}”`);
+  return el("div", { class: "detail" }, dl);
+}
+// The warning belongs to one meaning, so compare it with this concept's English.
+const falseFriends = c => c.forms.es.flatMap(f => friends.get(f.t) || []).filter(f => f.es_meaning === c.en);
+
+function row(c, i) {
+  const toggle = el("button", { class: "more", "aria-expanded": "false", "aria-label": `Details for ${c.forms.es[0].t}`, onclick() {
+    const open = toggle.getAttribute("aria-expanded") === "true";
+    toggle.setAttribute("aria-expanded", String(!open));
+    if (open) wrap.lastChild.remove(); else wrap.append(detail(c));
+  } }, "›");
+  const meaning = el("div", { class: "meaning" }, c.en, falseFriends(c).length ? el("small", { class: "warn" }, "Has a false friend") : null);
+  const wrap = el("div", {}, el("div", { class: "row" }, meaning, ...CODES.map(l => word(c, l)), el("div", { class: "toggle", style: "padding:0" }, toggle)));
+  return wrap;
+}
+let current = [], shown = 0;
+function addRows() {
+  $("grid").append(...current.slice(shown, shown + PAGE).map(row));
+  shown = Math.min(shown + PAGE, current.length);
+  const left = current.length - shown;
+  $("show-more").hidden = !left;
+  $("show-more").textContent = `Show ${Math.min(PAGE, left)} more`;
+}
+function update() {
+  current = selection(); shown = 0;
+  $("clear").hidden = FILTERS.every(id => !$(id).value);
+  $("count").textContent = current.length === 1 ? "1 entry" : `${current.length.toLocaleString("en")} entries`;
+  $("grid").replaceChildren(current.length
+    ? el("div", { class: "row head", "aria-hidden": "true" }, el("div", {}, "Meaning"), ...CODES.map(l => el("div", { class: l }, LANGS[l])), el("div"))
+    : el("p", { class: "empty" }, "Nothing matches. Try another spelling or clear the filters."));
+  addRows();
+  if (!$("quiz").hidden) quizSetup();
+}
+for (const id of FILTERS) $(id).addEventListener("input", update);
+$("clear").onclick = () => { for (const id of FILTERS) $(id).value = ""; update(); $("q").focus(); };
+$("show-more").onclick = () => {
+  const from = shown; addRows();
+  $("grid").children[from + 1]?.querySelector(".more").focus({ preventScroll: true });
+};
+
+// --- Quiz ----------------------------------------------------------------------
+const NAMES = { en: "English", ...LANGS };
+const store = {
+  get() { try { const v = JSON.parse(localStorage.getItem("romance-missed")); return new Set(Array.isArray(v) ? v : []); } catch { return new Set(); } },
+  set(ids) { try { localStorage.setItem("romance-missed", JSON.stringify([...ids])); } catch { /* storage is off: only this visit */ } },
+};
+let missed = store.get(), prompt_ = "en", hide = new Set(["es"]);
+// A word whose sources disagree must not be taught as an answer.
+const usable = (c, l) => l === "en" ? [{ t: c.en }] : (c.forms[l] || []).filter(f => f.s !== "conflict");
+const quizzable = (c, need) => need.every(l => usable(c, l).length);
+
+function quizSetup(focus) {
+  const choices = ["en", ...translated], asked = [...hide].filter(l => l !== prompt_);
+  const pool = asked.length ? selection().filter(c => quizzable(c, [prompt_, ...asked])) : [];
+  const again = pool.filter(c => missed.has(c.id));
+  const select = el("select", { id: "prompt", onchange(e) {
+    prompt_ = e.target.value;
+    if (![...hide].some(l => l !== prompt_)) hide = new Set([choices.find(l => l !== prompt_)]);
+    quizSetup("prompt");
+  } }, ...choices.map(l => el("option", { value: l, selected: l === prompt_ }, NAMES[l])));
+  const checks = ["en", ...CODES].filter(l => l !== prompt_).map(l => {
+    const ready = choices.includes(l);
+    return el("label", { class: ready ? "" : "off" }, el("input", { type: "checkbox", id: `hide-${l}`, checked: ready && hide.has(l), disabled: !ready,
+      onchange(e) { e.target.checked ? hide.add(l) : hide.delete(l); quizSetup(`hide-${l}`); } }), NAMES[l] + (ready ? "" : " (no translations yet)"));
+  });
+  const message = !asked.length ? "Choose at least one language to guess."
+    : pool.length ? `${pool.length.toLocaleString("en")} ${pool.length === 1 ? "entry fits" : "entries fit"} the filters above. A round has up to ${ROUND}.`
+    : "No entry fits the filters above in these languages.";
+  $("quiz").replaceChildren(el("div", { class: "panel setup" }, el("h2", {}, "Quiz"),
+    el("div", {}, el("label", { for: "prompt", style: "font-weight:600" }, "Show me"), select),
+    el("fieldset", {}, el("legend", {}, "Hide and let me guess"), el("div", { class: "checks" }, ...checks)),
+    el("div", { role: "status" }, message),
+    el("div", { class: "actions", style: "margin:0" },
+      el("button", { class: "btn primary", id: "start", disabled: !pool.length, onclick: () => play(pool, asked) }, "Start"),
+      again.length ? el("button", { class: "btn", id: "start-missed", onclick: () => play(again, asked) }, `Practise missed (${again.length})`) : null)));
+  if (focus) $(focus)?.focus();
+}
+function shuffle(list) {
+  const a = [...list];
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
+}
+function play(pool, asked) {
+  $("filters").hidden = true;
+  const deck = shuffle(pool).slice(0, ROUND), wrong = [], from = prompt_;
+  let i = 0;
+  const finish = () => {
+    $("quiz").replaceChildren(el("div", { class: "panel card" }, el("h2", { tabindex: "-1", id: "result" }, `${deck.length - wrong.length} of ${deck.length} known`),
+      wrong.length ? el("p", {}, "To practise again:") : el("p", {}, "Nothing missed in this round."),
+      ...wrong.map(c => el("div", { class: "line" }, el("span", {}, c.en), el("span", { class: "word", lang: "es" }, c.forms.es.map(f => f.t).join(", ")))),
+      el("div", { class: "actions" },
+        wrong.length ? el("button", { class: "btn primary", onclick: () => play(wrong, asked) }, "Repeat these") : null,
+        el("button", { class: wrong.length ? "btn" : "btn primary", onclick: () => play(pool, asked) }, "New round"),
+        el("button", { class: "btn", onclick: leave }, "Change settings"))));
+    $("result").focus();
+  };
+  const leave = () => { $("filters").hidden = false; quizSetup("start"); };
+  const card = () => {
+    if (i >= deck.length) return finish();
+    const c = deck[i], open = new Set();
+    const answer = known => {
+      if (known) missed.delete(c.id); else { missed.add(c.id); wrong.push(c); }
+      store.set(missed); i++; card();
+    };
+    const draw = focus => {
+      const done = asked.every(l => open.has(l));
+      const line = l => {
+        const forms = usable(c, l);
+        if (!forms.length) return null;
+        const hidden = asked.includes(l) && !open.has(l);
+        return el("div", { class: `line ${l}` }, el("span", {}, NAMES[l]), hidden
+          ? el("div", {}, el("button", { class: "btn", "aria-label": `Show ${NAMES[l]}`, onclick: () => { open.add(l); draw(); } }, "Show"))
+          : el("span", { class: "word", lang: l }, ...forms.flatMap((f, n) => [n ? ", " : "", f.t, f.g ? el("span", { class: "g" }, ` ${f.g}`) : ""])));
+      };
+      const order = [from, ...["en", ...CODES].filter(l => l !== from)];
+      $("quiz").replaceChildren(el("div", { class: "panel card" }, el("p", { class: "count", style: "margin-top:0" }, `${i + 1} of ${deck.length}`),
+        el("div", { "aria-live": "polite" }, ...order.map(line).filter(Boolean)),
+        el("div", { class: "actions" }, ...(done
+          ? [el("button", { class: "btn primary", id: "next", onclick: () => answer(true) }, "I knew it"), el("button", { class: "btn", onclick: () => answer(false) }, "I missed it")]
+          : [el("button", { class: "btn primary", id: "next", onclick: () => { asked.forEach(l => open.add(l)); draw(); } }, asked.length > 1 ? "Show all" : "Show answer")]),
+          el("button", { class: "btn", onclick: leave }, "Stop"))));
+      $("next").focus({ preventScroll: true });
+    };
+    draw();
+  };
+  card();
+}
+
+// --- False friends ---------------------------------------------------------------
+// What the other language really says for the Spanish word, if the table has it.
+function rightWord(f) {
+  const c = (bySpanish.get(f.es) || bySpanish.get(f.es.replace(/o$/, "o/a")) || []).find(c => c.en === f.es_meaning);
+  const words = c ? usable(c, f.lang).map(x => x.t).filter(t => t !== f.text) : [];
+  return words.length ? el("p", { class: "right" }, `For “${f.es_meaning}”, say `, el("i", { lang: f.lang }, words.join(", "))) : null;
+}
+$("friends").append(el("div", { class: "panel" }, el("h2", {}, "False friends"),
+  el("p", {}, "Words that look alike but have different main meanings. Some also share a rarer meaning."),
+  el("label", { for: "ff-lang" }, "Compare Spanish with "),
+  el("select", { id: "ff-lang", style: "width:auto", onchange: e => { for (const n of document.querySelectorAll(".ff")) n.hidden = !!e.target.value && n.dataset.lang !== e.target.value; } },
+    el("option", { value: "" }, "all three"), ...CODES.slice(1).map(l => el("option", { value: l }, LANGS[l]))),
+  ...DATA.friends.map(f => el("div", { class: "ff", "data-lang": f.lang },
+    el("div", { class: "es" }, el("span", {}, "Spanish"), el("p", { class: "word", lang: "es" }, f.es), el("p", {}, f.es_meaning)),
+    el("div", { class: f.lang }, el("span", {}, LANGS[f.lang]), el("p", { class: "word", lang: f.lang }, f.text), el("p", {}, f.meaning), rightWord(f))))));
+
+// --- Sections --------------------------------------------------------------------
+function show(view) {
+  for (const id of ["compare", "quiz", "friends"]) $(id).hidden = id !== view;
+  $("filters").hidden = view === "friends";
+  for (const b of document.querySelectorAll("nav button"))
+    b.dataset.view === view ? b.setAttribute("aria-current", "page") : b.removeAttribute("aria-current");
+  if (view === "quiz") quizSetup();
+}
+for (const b of document.querySelectorAll("nav button")) b.onclick = () => show(b.dataset.view);
+
+const absent = CODES.filter(l => !translated.includes(l)).map(l => LANGS[l]);
+if (absent.length) {
+  $("notice").hidden = false;
+  $("notice").textContent = `${new Intl.ListFormat("en").format(absent)} ${absent.length > 1 ? "have" : "has"} no translations yet. Until then, a dash marks the gap.`;
+}
+update();
+</script>
+</body>
+</html>
