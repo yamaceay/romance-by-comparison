@@ -5,12 +5,16 @@ Usage: python scripts/build_app.py [OUT.html]   (default: dist/index.html)
 Reads data/*.csv, never changes them. Run it again after any data change.
 Standard library only.
 """
-import csv, json, sys
+import csv, json, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LANGS = ["es", "pt-BR", "fr", "it"]
 STATUSES = {"seed", "agreed", "conflict", "draft", "reviewed", "verified"}
+
+# Remarks about how a word was checked; they say nothing about the language.
+CHECKING = re.compile(r"checked against|correct in the sentence|by accident|matched|reviewed earlier|no entry|^correct;"
+                      r"|was dropped|reflexive lost|verb became|written as digits|^feminine ")
 
 
 def read(name):
@@ -34,8 +38,10 @@ def load():
             sys.exit(f"{where}: no such concept")
         if f["lang"] not in LANGS or f["status"] not in STATUSES or not f["text"]:
             sys.exit(f"{where}: bad language, status or empty text")
+        if f["status"] == "conflict":  # not settled yet, so it stays off the page
+            continue
         fem = feminine.pop((f["concept_id"], f["lang"], f["text"]), "")
-        form = {"t": f["text"], "f": fem, "s": f["status"], "g": f["gender"], "n": f["note"]}
+        form = {"t": f["text"], "f": fem, "g": f["gender"], "n": "" if CHECKING.search(f["note"]) else f["note"]}
         concepts[f["concept_id"]]["forms"].setdefault(f["lang"], []).append({k: v for k, v in form.items() if v})
     if feminine:  # the masculine word was changed, so its feminine needs a look too
         print(f"Warning: {len(feminine)} feminine forms belong to no current word, such as {next(iter(feminine))}")
